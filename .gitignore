@@ -1,0 +1,13 @@
+node_modules/
+.env
+
+backend/node_modules/
+frontend/.dart_tool/
+frontend/.idea/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/ios/Pods/
+frontend/ios/.symlinks/
+frontend/macos/Pods/
+*.zip
